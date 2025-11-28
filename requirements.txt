@@ -1,0 +1,7 @@
+flask
+flask-cors
+openai
+replicate
+requests
+python-dotenv
+werkzeug
